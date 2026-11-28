@@ -8,5 +8,6 @@
     "supercharged-links-gen",
     "concept-links"
   ],
-  "accentColor": "#3b7a24"
+  "accentColor": "#3b7a24",
+  "showRibbon": true
 }
